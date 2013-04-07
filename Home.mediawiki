@@ -1,3 +1,5 @@
+= Eye of the Beholder: Waterdeep Sewers =
+
 This page tracks assets that are needed to complete EOB recreation in Grimrock:
 
 == Wallsets ==
