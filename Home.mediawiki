@@ -10,6 +10,8 @@ This page tracks assets that are needed to complete EOB recreation in Grimrock:
 * inner sanctum
 
 == Monsters ==
+There's a nice gallery of original monsters here: http://stanislavs.tripod.com/games/eob1mons.htm
+
 * kobold (lv 1)
 * <strike>leech (lv 1)</strike>
 * <strike>axe wielding skeleton (lv 2)</strike>
@@ -43,5 +45,4 @@ This page tracks assets that are needed to complete EOB recreation in Grimrock:
 * level 10 - generated with EobConverter, NOT playable
 * level 11 - generated with EobConverter, NOT playable
 * level 12 - generated with EobConverter, NOT playable
-
 
