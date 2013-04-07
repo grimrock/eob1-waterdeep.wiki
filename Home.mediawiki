@@ -19,6 +19,7 @@ There's a [http://stanislavs.tripod.com/games/eob1mons.htm nice gallery of origi
 * Kuo-toa (lv 3)
 * flind (lv 3)
 * <strike>spider (lv 4,5)</strike>
+* dwarves (lv 5)
 * kenku (lv 6)
 * drow elf (lv 7)
 * skeletal lord (lv 7)
@@ -31,8 +32,11 @@ There's a [http://stanislavs.tripod.com/games/eob1mons.htm nice gallery of origi
 * xorn (lv 11)
 * stone golem (lv 12)
 
-Unique monsters:
-* drow mage (lv 6) - [http://www.grimrock.net/forum/viewtopic.php?p=57957#p57957 discussion], could use [http://grimrock.nexusmods.com/mods/105 existing mod]
+Unique monsters and NPCs:
+* cleric (lv 5) - no way to fight him, so static figure will suffice
+* dark-robed mage (lv 6) - [http://www.grimrock.net/forum/viewtopic.php?p=57957#p57957 discussion], could use [http://grimrock.nexusmods.com/mods/105 existing mod]
+* Shindia (lv 10) - no way to fight him, so static figure will suffice
+* Keirgar (lv 10) - no way to fight him, so static figure will suffice
 * beholder (lv 12) - [http://www.grimrock.net/forum/viewtopic.php?p=57928#p57928 WIP by Neikun]
 
 == Levels ==
