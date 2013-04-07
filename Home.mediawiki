@@ -4,7 +4,7 @@ This page tracks assets that are needed to complete EOB recreation in Grimrock:
 
 == Wallsets ==
 * <strike>sewers</strike>
-* dwarven ruins
+* dwarven ruins - stub created
 * drow levels
 * mantis hive
 * inner sanctum
