@@ -11,7 +11,7 @@ This page tracks assets that are needed to complete EOB recreation in Grimrock:
 
 == Dungeon objects/decorations ==
 === Dwarven ruins ===
-* chain in the middle of the wall that can be pulled, 2 positions: short (pulled up), long (pulled down) [http://klub.com.pl/grimrock/eob1/eob-lv4-chain-high.png chain high] [http://klub.com.pl/grimrock/eob1/eob-lv4-chain-low.png chain low]
+* chain in the middle of the wall that works as a lever, 2 positions: short (pulled up), long (pulled down) [http://klub.com.pl/grimrock/eob1/eob-lv4-chain-high.png chain high], [http://klub.com.pl/grimrock/eob1/eob-lv4-chain-low.png chain low]
 
 == Monsters ==
 There's a [http://stanislavs.tripod.com/games/eob1mons.htm nice gallery of original monsters].
