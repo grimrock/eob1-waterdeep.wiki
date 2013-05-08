@@ -4,7 +4,7 @@ This page tracks assets that are needed to complete EOB recreation in Grimrock:
 
 == Wallsets ==
 * <strike>sewers</strike>
-* dwarven ruins - stub created
+* dwarven ruins - stub created ([http://klub.com.pl/grimrock/eob1/eob-lv4-door-open.png door1] [http://klub.com.pl/grimrock/eob1/eob-lv4-door.png door2] [http://klub.com.pl/grimrock/eob1/eob-lv4-pressure-plate-26.19.png pressure plate] [http://klub.com.pl/grimrock/eob1/eob-lv4-small-button-24.20.png button] [http://klub.com.pl/grimrock/eob1/eob-lv4-wall-text-13.3.png wall text])
 * drow levels
 * mantis hive
 * inner sanctum
@@ -12,6 +12,12 @@ This page tracks assets that are needed to complete EOB recreation in Grimrock:
 == Dungeon objects/decorations ==
 === Dwarven ruins ===
 * chain in the middle of the wall that works as a lever, 2 positions: short (pulled up), long (pulled down) [http://klub.com.pl/grimrock/eob1/eob-lv4-chain-high.png chain high], [http://klub.com.pl/grimrock/eob1/eob-lv4-chain-low.png chain low]
+* [http://klub.com.pl/grimrock/eob1/eob-lv4-lever-15.2.png ornate lever] (at pos 15,2)
+* [http://klub.com.pl/grimrock/eob1/eob-lv4-portal-amulet-16.1.png portal activated by amulet]
+* [http://klub.com.pl/grimrock/eob1/eob-lv4-statue-lock-15.23.png statue lock]
+* [http://klub.com.pl/grimrock/eob1/eob-lv4-wall-small-statue-16.5.png statue (decoration)]
+* statue lever [http://klub.com.pl/grimrock/eob1/eob-lv4-wall-statue-lever-13.4.png up], [http://klub.com.pl/grimrock/eob1/eob-lv4-wall-statue-lever-down-13.4.png down]
+
 
 == Monsters ==
 There's a [http://stanislavs.tripod.com/games/eob1mons.htm nice gallery of original monsters].
