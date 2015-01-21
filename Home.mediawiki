@@ -53,9 +53,9 @@ Unique monsters and NPCs:
 * level 1 - playable
 * level 2 - playable
 * level 3 - playable
-* level 4 - generated with EobConverter, somewhat playable (WIP)
-* level 5 - generated with EobConverter, NOT playable
-* level 6 - generated with EobConverter, NOT playable
+* level 4 - playable (alfa tested)
+* level 5 - playable (alfa tested)
+* level 6 - playable (alfa tested)
 * level 7 - generated with EobConverter, NOT playable
 * level 8 - generated with EobConverter, NOT playable
 * level 9 - generated with EobConverter, NOT playable
